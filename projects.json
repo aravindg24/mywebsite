@@ -6,7 +6,7 @@
     "homepage": "https://aravindg24.github.io/mywebsite/",
     "language": "CSS",
     "stars": 0,
-    "updated_at": "2026-12-11T13:42:36Z",
+    "updated_at": "2026-12-12T13:42:02Z",
     "topics": []
   },
   {
@@ -47,16 +47,6 @@
     "language": "Python",
     "stars": 0,
     "updated_at": "2026-01-09T20:49:56Z",
-    "topics": []
-  },
-  {
-    "name": "resolve-ai",
-    "description": "🔧 AI repair assistant: Snap a photo of anything broken, get instant step-by-step fix instructions powered by Google Gemini.",
-    "html_url": "https://github.com/aravindg24/resolve-ai",
-    "homepage": "https://resolve-ai-service-960225205764.us-central1.run.app/",
-    "language": "TypeScript",
-    "stars": 0,
-    "updated_at": "2025-12-12T21:52:19Z",
     "topics": []
   }
 ]
